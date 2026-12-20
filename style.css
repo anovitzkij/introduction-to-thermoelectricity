@@ -1,0 +1,261 @@
+/* ==================================================
+   Introduction to Thermoelectricity
+   Dark amber academic theme
+   ================================================== */
+
+/* 01. Color palette */
+
+:root {
+    --te-bg: #0d1117;
+    --te-sidebar: #161b22;
+    --te-surface: #1c2128;
+    --te-border: #30363d;
+    --te-text: #e6edf3;
+    --te-muted: #9ca3af;
+    --te-accent: #b45309;
+    --te-link: #f59e0b;
+    --te-hover: #fbbf24;
+
+    color-scheme: dark;
+}
+
+/* 02. Global typography */
+
+html, body {
+    background-color: var(--te-bg);
+    color: var(--te-text);
+
+    font-family: "Inter", -apple-system,
+                 BlinkMacSystemFont, "Segoe UI",
+                 Helvetica, Arial, sans-serif;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+article {
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--te-text);
+}
+
+/* 03. Main layout */
+
+header,
+nav,
+aside {
+    background-color: var(--te-sidebar);
+    border-color: var(--te-border);
+    color: var(--te-text);
+}
+
+main {
+    background-color: var(--te-bg);
+}
+
+/* 04. Headings */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--te-text);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+}
+
+article h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+article h2 {
+    font-size: 1.55rem;
+    margin-top: 2em;
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid var(--te-border);
+}
+
+article h3 {
+    font-size: 1.2rem;
+    margin-top: 1.6em;
+}
+
+/* 05. Links and navigation */
+
+article a {
+    color: var(--te-link);
+    text-decoration-color: var(--te-accent);
+    text-underline-offset: 3px;
+}
+
+article a:hover {
+    color: var(--te-hover);
+}
+
+nav a,
+aside a {
+    color: var(--te-muted);
+    border-radius: 5px;
+}
+
+nav a:hover,
+aside a:hover {
+    color: var(--te-link);
+    background-color: #b453091a;
+}
+
+a[aria-current="page"],
+a[aria-current="location"] {
+    color: var(--te-link) !important;
+    background-color: #b4530920;
+    font-weight: 600;
+}
+
+/* 06. Code and Jupyter notebooks */
+
+pre {
+    background-color: var(--te-surface);
+    border: 1px solid var(--te-border);
+    border-radius: 8px;
+    font-size: 0.875rem;
+    line-height: 1.65;
+    overflow-x: auto;
+}
+
+code, pre, kbd, samp {
+    font-family: "JetBrains Mono",
+                 "SFMono-Regular", Consolas,
+                 "Liberation Mono", monospace;
+}
+
+article :not(pre) > code {
+    color: var(--te-link);
+    background-color: var(--te-surface);
+    padding: 0.15em 0.35em;
+    border-radius: 4px;
+}
+
+pre code {
+    background: transparent;
+}
+
+/* 07. Scientific equations */
+
+.katex-display {
+    padding: 0.75rem 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.katex {
+    color: var(--te-text);
+}
+
+/* 08. Figures and captions */
+
+article img {
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+figcaption {
+    color: var(--te-muted);
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin-top: 0.75rem;
+}
+
+/* Do not invert scientific figures or plots. */
+
+/* 09. Tables */
+
+article table {
+    font-size: 0.9rem;
+    border-collapse: collapse;
+}
+
+article th {
+    background-color: var(--te-sidebar);
+    color: var(--te-text);
+    font-weight: 600;
+}
+
+article th,
+article td {
+    border-color: var(--te-border);
+    padding: 0.65rem 0.85rem;
+}
+
+article tbody tr:nth-child(even) {
+    background-color: #ffffff04;
+}
+
+article tbody tr:hover {
+    background-color: #b453090d;
+}
+
+/* 10. Cards and callouts */
+
+article blockquote {
+    background-color: var(--te-surface);
+    border-left: 3px solid var(--te-accent);
+    padding: 0.85rem 1.15rem;
+    border-radius: 0 6px 6px 0;
+}
+
+article hr {
+    border-color: var(--te-border);
+}
+
+/* 11. Buttons and form elements */
+
+input, select, textarea {
+    background-color: var(--te-surface);
+    color: var(--te-text);
+    border-color: var(--te-border);
+}
+
+button:hover {
+    border-color: var(--te-accent);
+}
+
+:focus-visible {
+    outline: 2px solid var(--te-link);
+    outline-offset: 3px;
+}
+
+/* 12. Text selection */
+
+::selection {
+    background-color: var(--te-accent);
+    color: #ffffff;
+}
+
+/* 13. Scrollbars */
+
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #484f58 var(--te-bg);
+}
+
+/* 14. Mobile layout */
+
+@media (max-width: 768px) {
+    article {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    article h1 {
+        font-size: 1.85rem;
+    }
+
+    article h2 {
+        font-size: 1.35rem;
+    }
+}
+
+/* End of theme */
