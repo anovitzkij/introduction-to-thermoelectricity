@@ -35,11 +35,18 @@ site:
   title: Introduction to Thermoelectricity
   options:
     style: ./style.css
+
+    logo: ./logo.svg
+    logo_dark: ./logo.svg
     logo_text: Thermoelectricity
+    logo_alt: Thermoelectric module
+    favicon: ./logo.svg
+
     hide_toc: false
     hide_outline: false
     hide_search: false
     hide_authors: false
     hide_footer_links: false
     hide_title_block: false
+
     outline_maxdepth: 3
