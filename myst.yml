@@ -28,3 +28,17 @@ project:
     - file: tutorials/heat_capacity_fitting.ipynb
 site:
   template: book-theme
+  title: Introduction to Thermoelectricity
+
+  options:
+    style: ./style.css
+    logo_text: Thermoelectricity
+
+    hide_toc: false
+    hide_outline: false
+    hide_search: false
+    hide_authors: false
+    hide_footer_links: false
+    hide_title_block: false
+
+    outline_maxdepth: 3
