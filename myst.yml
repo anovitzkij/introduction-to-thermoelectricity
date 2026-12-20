@@ -24,26 +24,22 @@ project:
     - file: guide/python-graphing.md
   - title: Computational Tutorials
     children:
-    - file: tutorials/effective_mass_model.ipynb
-    - file: tutorials/heat_capacity_fitting.ipynb
+    - file: tutorials/1_effective_mass_model.ipynb
+      title: Effective Mass Model
+    - file: tutorials/2_heat_capacity.ipynb
+      title: Heat Capacity
+    - file: tutorials/3_thermal_conductivity.ipynb
+      title: Thermal Conductivity
 site:
   template: book-theme
   title: Introduction to Thermoelectricity
-
   options:
     style: ./style.css
-
-    logo: ./logo.svg
-    logo_dark: ./logo.svg
     logo_text: Thermoelectricity
-    logo_alt: Thermoelectric module
-    favicon: ./logo.svg
-
     hide_toc: false
     hide_outline: false
     hide_search: false
     hide_authors: false
     hide_footer_links: false
     hide_title_block: false
-
     outline_maxdepth: 3

@@ -1,155 +1,89 @@
 # Introduction to Thermoelectricity
 
-**An open educational resource for thermoelectric materials research**
+Created and curated by [Andrei Novitskii](https://scholar.google.com/citations?hl=ru&user=dVhWRjoAAAAJ) | [GitHub repository](https://github.com/anovitzkij/introduction-to-thermoelectricity)
 
-A curated collection of literature, software, databases,
-educational resources, and computational tutorials for
-students and researchers working in thermoelectricity.
+An open guide to thermoelectric materials research, educational resources and computational methods.
 
-Created and curated by
-[Andrei Novitskii](https://scholar.google.com/citations?hl=ru&user=dVhWRjoAAAAJ)
-· [GitHub](https://github.com/anovitzkij/introduction-to-thermoelectricity)
-
----
-
-## Research Resources
+## Research resources
 
 ::::{grid} 1 1 2 2
-
-:::{card} Recommended Literature
+:::{card} Recommended literature
 :class: te-card
-:link: guide/recommended-literature.md
 
-Books, textbooks, and review articles on
-thermoelectric materials and transport phenomena.
+Books and articles for thermoelectric materials research.
+
+[Explore literature →](guide/recommended-literature.md)
 :::
-
 :::{card} Software
 :class: te-card
-:link: guide/software.md
 
-Software and computational tools for
-materials science research.
+Tools for scientific research and materials modelling.
+
+[Explore software →](guide/software.md)
 :::
-
-:::{card} Courses & Lectures
+:::{card} Courses & lectures
 :class: te-card
-:link: guide/courses-lectures.md
 
-Educational courses, lectures, and learning materials.
+Educational materials and lectures.
+
+[Explore courses →](guide/courses-lectures.md)
 :::
-
 :::{card} Databases
 :class: te-card
-:link: guide/databases.md
 
-Materials databases and scientific property data.
+Scientific and materials data resources.
+
+[Explore databases →](guide/databases.md)
 :::
-
-:::{card} Tutorials
-:class: te-card
-:link: guide/tutorials.md
-
-Useful tutorials and practical research guides.
-:::
-
-:::{card} Research Repositories
-:class: te-card
-:link: guide/scientific-research-repositories.md
-
-Open scientific repositories and research resources.
-:::
-
 ::::
 
-## Computational Tutorials
+## Computational tutorials
 
-Python-based tutorials combining theoretical background,
-numerical calculations, and experimental data analysis.
+Python-based tutorials with theory, numerical calculations and illustrative examples.
 
-::::{grid} 1 1 2 2
+::::{grid} 1 1 2 3
 
 :::{card} Effective Mass Model
 :class: te-card te-tutorial
-:link: tutorials/effective_mass_model.ipynb
-:footer: Python · Jupyter Notebook
 
-Electronic transport properties and effective mass
-models for thermoelectric materials.
+![Schematic illustration: Effective Mass Model](assets/tutorial-cards/effective-mass.svg)
+
+Electronic transport, parabolic bands and effective mass models.
+
+[Open tutorial →](tutorials/1_effective_mass_model.ipynb)
 :::
 
-:::{card} Heat Capacity Fitting
+:::{card} Heat Capacity
 :class: te-card te-tutorial
-:link: tutorials/heat_capacity_fitting.ipynb
-:footer: Python · Jupyter Notebook
 
-Heat capacity models and fitting of experimental data.
+![Schematic illustration: Heat Capacity](assets/tutorial-cards/heat-capacity.svg)
+
+Debye and Einstein models, heat capacity and experimental fitting.
+
+[Open tutorial →](tutorials/2_heat_capacity.ipynb)
 :::
 
-:::{card} Python Scripts
-:class: te-card
-:link: guide/python-scripts.md
+:::{card} Thermal Conductivity
+:class: te-card te-tutorial
 
-Useful Python scripts for scientific computing.
-:::
+![Schematic illustration: Thermal Conductivity](assets/tutorial-cards/thermal-conductivity.svg)
 
-:::{card} Python Libraries for Graphing
-:class: te-card
-:link: guide/python-graphing.md
+Electronic and lattice thermal conductivity in thermoelectrics.
 
-Python tools for scientific plotting and visualization.
-:::
-
-::::
-
-## Academic Resources
-
-::::{grid} 1 1 2 2
-
-:::{card} Research Ethics
-:class: te-card
-:link: guide/research-ethics.md
-
-Responsible research and scientific integrity.
-:::
-
-:::{card} Scientific Publications
-:class: te-card
-:link: guide/search-for-scientific-publications-and-books.md
-
-Finding scientific articles, publications, and books.
-:::
-
-:::{card} Academic Writing
-:class: te-card
-:link: guide/academic-writing.md
-
-Scientific writing and manuscript preparation.
-:::
-
-:::{card} Data Visualization
-:class: te-card
-:link: guide/data-visualization-and-presentation.md
-
-Scientific figures, visualization, and presentation.
-:::
-
-:::{card} Additional Resources
-:class: te-card
-:link: guide/extra.md
-
-Additional materials and useful resources.
-:::
-
-:::{card} Feedback & Contributing
-:class: te-card
-:link: guide/feedback-and-contributing.md
-
-Suggestions, corrections, and contributions.
+[Open tutorial →](tutorials/3_thermal_conductivity.ipynb)
 :::
 
 ::::
 
----
+## Additional resources
 
-*Open science · Thermoelectric materials research*
+- [Tutorials](guide/tutorials.md)
+- [Scientific research repositories](guide/scientific-research-repositories.md)
+- [Research ethics](guide/research-ethics.md)
+- [Search for scientific publications and books](guide/search-for-scientific-publications-and-books.md)
+- [Academic writing](guide/academic-writing.md)
+- [Data visualization and presentation](guide/data-visualization-and-presentation.md)
+- [Python scripts](guide/python-scripts.md)
+- [Python libraries for graphing](guide/python-graphing.md)
+- [Extra](guide/extra.md)
+- [Feedback and contributing](guide/feedback-and-contributing.md)
