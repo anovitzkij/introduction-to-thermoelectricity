@@ -1,0 +1,195 @@
+# Extra
+
+
+- Writing
+    - The [base of academic writing](https://writersdiet.com/base/base/): a powerful tool to diagnose your writing weaknesses
+    - The [reverse outline](https://writing.wisc.edu/handbook/process/reverseoutlines/): a great way to check your paper’s structure
+- Software
+    - [AlternativeTo](https://alternativeto.net/) is a website which lists alternatives to web-based software, desktop computer software, and mobile apps
+    - [TinyWow](https://tinywow.com/) is a website with a huge selection of free, easy-to-use tools for PDF files, videos, images, and more
+- Career
+    - Lists of [funding opportunities](https://research.jhu.edu/rdt/funding-opportunities/) curated by Johns Hopkins University
+    - [FlowCV](https://app.flowcv.com) is a free online resume builder and resume templates
+- Fundamentals
+    - [Wiki: Introduction to Inorganic Chemistry](https://en.wikibooks.org/wiki/Introduction_to_Inorganic_Chemistry)
+    - [250 questions to a crystallographer](https://www.epfl.ch/schools/sb/research/iphys/teaching/crystallography/e-book/) by Gervais Chapuis
+- Education
+    - [Learning anything](https://learn-anything.xyz/) is the platform for knowledge discovery
+    - nanoHUB simulation tools
+        - [Advanced Thermoelectric Power Generation Simulator for Waste Heat Recovery and Energy Harvesting](https://nanohub.org/tools/advte)
+        - [Thin-Film and Multi-Element Thermoelectric Devices Simulator](https://nanohub.org/tools/thermo)
+        - [Thermoelectric Power Generator System Optimization and Cost Analysis](https://nanohub.org/tools/tedev)
+        - [Thermoelectric Power Factor Calculator for Superlattices](https://nanohub.org/tools/slpf)
+        - [Thermoelectric Power Factor Calculator for Nanocrystalline Composites](https://nanohub.org/tools/nccpf)
+        - [Thermoelectric Generator Module with Convective Heat Transfer](https://nanohub.org/tools/teg)
+        - [Optimized Workflow for Electronic and Thermoelectric Properties](https://nanohub.org/tools/owetp)
+        - [On-Chip Thermoelectric Cooling Tool](https://nanohub.org/tools/tec)
+        - [Multiscale Modeling of Thermoelectric Cooler](https://nanohub.org/tools/multiscaletec)
+        - [Linearized Boltzmann transport calculator for thermoelectric materials](https://nanohub.org/tools/btesolver)
+        
+- Popular science
+    - [Materialism Podcast](https://materialismpodcast.com/) Episode 4: [Turning Heat into Electricity](https://www.youtube.com/watch?v=zjaEgIwi4KA) (with [Paul Slusser](https://scholar.google.com/citations?user=f5p3KgMAAAAJ&hl=en)); also see Episode 35: [Spark Plasma Sintering](https://youtu.be/9dFT_1-JJdk)
+    - Подкаст [TBBT](https://beardycast.com/category/podcast/tbbt/) 287: [Термоэлектричество, РИТЭГи и источники энергии далекого космоса](https://www.youtube.com/watch?v=Uxaaf4lgplE) (с [Андреем Ворониным](https://scholar.google.com/citations?user=lZYmbnwAAAAJ&hl=ru&oi=ao))
+    - Научно-популярные лекции [А.В. Шевелькова](https://www.scopus.com/authid/detail.uri?authorId=6603954181) (МГУ, Россия) "[Термоэлектрики](https://youtu.be/j-7mgCZxJ3k)" и "[Термоэлектрические материалы](https://youtu.be/_FvoO64NrZw)"
+    - [Иванова А.С.](https://www.scopus.com/authid/detail.uri?authorId=57224748568) (НИТУ “МИСиС”, Россия) “[Термоэлектрические эффекты, генераторы и материалы](https://vk.com/video-138150365_456239089)”, 2021
+- TE applications
+    - habr: “[Термоэлектрическая зарядка для гаджетов и для приготовления еды](https://habr.com/ru/post/154283/)”
+    - habr: “[FlameStower — зарядка телефона от костра](https://habr.com/ru/post/195766/)”
+    - habr: “[PowerPot — котелок, который может зарядить ваш смартфон](https://habr.com/ru/post/213439/)”
+    - [Mother bracelet](https://mother-bracelet.com/) is the fitness tracker that works from body heat
+    - [Power watch](https://www.powerwatch.com/) is the watch powered by the body heat of its wearer
+    - Radioisotope Thermoelectric Generators (RTGs):
+        - [NASA Radioisotope power systems](https://rps.nasa.gov/)
+        - [Radioisotope Power Sources](https://beyondnerva.com/radioisotope-power-sources/) by Beyond NERVA
+        - habr: “[РИТЭГ: прозаичные тепло и электричество для космических аппаратов](https://habr.com/ru/post/231197/)”
+        - habr: “[Радиоизотопный термоэлектрический генератор для Кассини: 10 лет на плутониевых батарейках](https://habr.com/ru/post/228295/)”
+        - habr: “[Астронавт Марк Уотни и РИТЭГ](https://habr.com/ru/post/368603/)”
+- Data & statistics
+    - The International Energy Agency [website](https://www.iea.org/data-and-statistics/charts)
+    - Data on [renewable energy technologies](https://ourworldindata.org/renewable-energy) across the world
+- Further reading
+    - Textbooks in Russian
+        - Киреев П.С. – [Физика полупроводников](https://drive.google.com/open?id=1Wj6FVOwjtLr9k4UAg_G7J-MJ2DgBHf-8) (1975)
+        - Фистуль В.И. – [Введение в физику полупроводников](https://drive.google.com/open?id=1mSynSQHBv5LkbmecZssar_tGM_F_gHIG) (1984)
+        - Шалимова К.В. – [Физика полупроводников](https://drive.google.com/open?id=1M-YHLnJrzRr7bhKND2J8T70U4PSAWQYi) (1985)
+        - Иоффе А.Ф. – [Физика полупроводников](https://drive.google.com/open?id=1GjzKIqufNWgvS0IpwO7Zk3BbnUaesfVg&authuser=m154161%40edu.misis.ru&usp=drive_fs) (1957)
+        - Драбл Дж., Голдсмид Г. – [Теплопроводность полупроводников](https://drive.google.com/open?id=1EMvzK_YzjPS5NJuC1rSXmoQ4oO_1dImQ) (1963)
+        - Тейлор Дж. – [Введение в теорию ошибок](https://drive.google.com/open?id=1Dz-WMiqXEeZqbg-3go8OREMrVAMh1VSC) (1985)
+        - Булат Л.П. – [Термоэлектрическое охлаждение. Курс лекций](https://drive.google.com/open?id=1aXmOY2eHrE1sK7bLM7qg1CWH1iHCwmJA) (2002)
+        - Горелик С.С., Дашевский М.Я. – [Материаловедение полупроводников и диэлектриков](https://drive.google.com/open?id=1Cu7Ex5NXDl7PV9FqzYaVf1nLOFEOkDmF) (2003)
+        - Гуртов В.А. – [Физика твердого тела для инженеров](https://drive.google.com/open?id=1FASAzgjxHI3BsWNxfJwrkW1Xqo0saRZw) (2012)
+        - Фистуль В.И. – [Сильно легированные полупроводники](https://drive.google.com/open?id=1PVmwufvRcVozVz9feAqpkoDr46F5zvJv) (1967)
+        - Каллистер У.Д., мл. – [Материаловедение: от технологии к применению (металлы, керамика, полимеры)](https://batrachos.com/sites/default/files/pictures/Books/Kallister_Retvich_2011_Materialovedenie_ot%20tehnologii%20k%20primeneniyu%20(metallyi,%20keramika,%20polimeryi).pdf) (2011)
+        - Киттель Ч. – [Введение в физику твердого тела](https://group8209.ru/Books/FKS/FKS_Kittel_elem_FKS.pdf) (1962)
+        - Бонч-Бруевич В.Л. – [Физика полупроводников](https://drive.google.com/open?id=1GVqX8aKW6dLX0kpw-n-iGNkE3wTk_3pB) (1977)
+        - Спицына Л.Г. – [Физика полупроводников и металлов](https://drive.google.com/open?id=1T7L20oORdEo0xMkPx7YSWIHwHbHqdN7b) (1976)
+        - Павлов Л.П. – [Методы измерения параметров полупроводниковых материалов](https://drive.google.com/open?id=1br-j96Zi9d4qeLpAwc6-epd3WKsM6hzG) (1987)
+        - Физика твердого тела и полупроводников
+            - Ансельм А.И. – Введение в теорию полупроводников (1978)
+            - Аскеров Б.М. – Электронные явления переноса в полупроводниках (1985)
+            - Ашкрофт Н. – Физика твердого тела. Том 1 и 2 (1979)
+            - Бонч-Бруевич В.Л. – [Сборник задач по физике полупроводников](https://drive.google.com/open?id=1nkGgdwHG_ifsUmjnxGTp2sigl2xen9qo) (1987)
+            - Воробьев Ю.В. – Методы исследования полупроводников (1988)
+            - Гаман В.И. – Физика полупроводниковых приборов (2000)
+            - Гантмахер В.Ф. – Электроны в неупорядоченных средах (2013)
+            - Голдсмид Г.Дж. – Задачи по физике твердого тела (1976)
+            - Дульнев Г.Н. – Теплопроводность смесей и композиционных материалов (1974)
+            - Емцев В.В. – Примеси и точечные дефекты в полупроводниках (1981)
+            - Забродский А.Г., Немов С.А., Равич Ю.И. – Электронные свойства неупорядоченных систем (2000)
+            - Займан Дж. – Электроны и фононы. Теория явлений переноса в твердых телах (1962)
+            - Зеегер К. – Физика полупроводников (1977)
+            - Ланно М. – Точечные дефекты в полупроводниках. Теория (1984)
+            - Матаре Г. – Электроника дефектов в полупроводниках (1974)
+            - Павлов Л.П. – Методы измерения параметров полупроводниковых материалов (1987)
+            - Равич Ю.И., Немов С.А. – Аморфные тела, сплавы и неоднородные среды (1998)
+            - Равич Ю.И., Немов С.А. – Физика неупорядоченных полупроводников (1994)
+            - Стильбанс Л.С. – Физика полупроводников (1967)
+            - Херман Х. – Полупроводниковые сверхрешетки (1989)
+            - Шевченко О.Ю. – Основы физики твердого тела. Учебное пособие (2010)
+        - Термоэлектричество
+            - Бернштейн А.С. – Термоэлектрические генераторы (1956)
+            - Бурштейн А.И. – Физические основы расчета полупроводниковых термоэлектрических устройств (1962)
+            - Буряк А.А., Карпова Н.Б. – Очерки развития термоэлектричества (1988)
+            - Буряк А.А., Карпова Н.Б. – Термоэлектричество вчера, сегодня, завтра (1987)
+            - Гольцман Б.М. – Полупроводниковые термоэлектрические материалы на основе теллурида висмута (1972)
+            - Гольцман Б. М. – Пленочные термоэлементы. Физика и применение (1985)
+            - Кайданов В.И., Нуромский А.Б. – Электропроводность, термоэлектрические явления и теплопроводность полупроводников (1981)
+            - Иорданишвили Е.К. – Термоэлектрические источники питания (1968)
+            - Иоффе А.Ф. – Термоэлектрическое охлаждение (1956)
+            - Равич Ю.И. – Методы исследования полупроводников в применении к халькогенидам свинца PbTe, PbSe и PbS (1968)
+        - Физическая химия и материаловедение
+            - Арсеньтьев П.П. – Физико-химические методы исследования металлургических процессов (1988)
+            - Арзамасов Б.Н. – Материаловедение (2002)
+            - Березоская В.В. и др. – Диаграммы состояния тройных систем (2016)
+            - Бокштейн Б.С. – Атомы блуждают по кристаллу (1984)
+            - Бокштейн Б.С. – Диффузия атомов и ионов в твердых телах (2005)
+            - Бокштейн Б.С. – Диффузия в металлах (1978)
+            - Бокштейн Б.С. – Краткий курс физической химии (2001)
+            - Бокштейн Б.С. – Физическая химия. Термодинамика и кинетика (2012)
+            - Болдырев В.В. - Фундаментальные основы механической активации, механосинтеза и механохимических технологий (2009)
+            - Жуховицкий А.А. – Физическая химия (1987)
+            - Ивенсен В.А. – Кинетика уплотнения металлических порошков при спекании (1971)
+            - Ивенсен В.А. – Феноменология спекания (1985)
+            - Карабосов Ю.С. – Новые материалы (2002)
+            - Кузьмич Ю.В – Механическое легирование (2005)
+            - Лахтин Ю.М., Леонтьева В.П. – Материаловедение (1990)
+            - Лившиц Б.Г., Крапошин В.С., Липецкий Я.Л. – [Физические свойства металлов и сплавов](https://drive.google.com/open?id=1q68Lktfyf-wEIdB4FX2NDzyMYplWZ0t-) (1980)
+            - Рыжонков Д.И. – Наноматериалы (2017)
+            - Шаскольская М.П. – Кристаллография (1984)
+            - Уманский Я.С., Скаков Ю.А., Иванов А.Н., Расторгуев Л.Н. – Кристаллография, рентгенография и электронная микроскопия (1982)
+        - Письмо
+            - Кириллова О.В. и др. – [Краткие рекомендации по подготовке и оформлению научных статей в журналах, индексируемых в международных наукометрических базах данных](https://drive.google.com/file/d/1PuH__aSXCLQTl8O2AZQ2Qy1RJIGpD3o5/view?usp=sharing) (2017)
+            - Столяров А.В. – [Сверстай диплом красиво: LaTeX за три дня](http://www.stolyarov.info/books/pdf/latex3days.pdf) (2010)
+    - Textbooks in English
+        - Solid-state physics and chemistry
+            - Altmann S. – Band Theory of Solids - An Intro. from the Point of View of Symmetry (1991)
+            - Ashcroft N.W., Mermin N.D. – Solid State Physics (1976)
+            - Burns G., Glazer A.M. – Space Groups for Solid State Scientists (2013)
+            - Canadell E. – Orbital Approach to the Electronic Structure of Solids (2012)
+            - Cox P.A. – The Electronic Structure and Chemistry Of Solids (1987)
+            - Davies J.H. – The Physics of Low-Dimensional Semiconductors An Introduction (1998)
+            - Dresselhaus M.S. – Solid State Physics (2001)
+            - Glusker Jenny P., Lewis Mitchell, Rossi Miriam – Crystal Structure Analysis for Chemists and Biologists (1994)
+            - Goldsmid H.J., Drabble J.R. – Thermal Conduction in Semiconductors (1961)
+            - Hoffmann R. – Solids and Surfaces. A Chemists View of Bonding in Extended Structures (1989)
+            - Hook J.R. – Solid state physics (1991)
+            - Karplus M., Porter R.N. – Atoms and Molecules: An Introduction for Students of physical chemistry (1970)
+            - Kaxiras E. – Atomic Electronic Structure Solids (2008)
+            - Martin R. – Electronic Structure: Basic Theory and Practical Methods (2008)
+            - Mott F. Neville, Jones H. – The Theory of the Properties of Metals and Alloys (1945)
+            - Myers H.P. – Introductory Solid State Physics (1997)
+            - Pettifor D.G. – Bonding and Structure of Molecules and Solids (1995)
+            - Phillips J.C. – Bonds and Bands in Semiconductors (1973)
+            - Pierret R.F. – Advanced semiconductor fundamentals (2003)
+            - Pierret R.F. – Semiconductor device fundamentals (1956)
+            - Rao C.N.R., Muller A., Cheetham A.K. – The Chemistry of Nanomaterials Synthesis, Properties and Applications (2004)
+            - Shriver and Atkins – Inorganic Chemistry (2009)
+            - Simon S.H. – The Oxford Solid State Basics (2013)
+            - Smart L.E., Moore E.A. – Solid State Chemistry. An Introduction (2005)
+            - Szabo A. and Ostlund N.S. – Modern Quantum Chemistry: Introduction to Advanced Electronic Structure Theory (1996)
+            - Dresselhaus, M. - Solid State Properties: From Bulk to Nano (2018)
+            - Grundmann M. – The Physics of Semiconductors (2006)
+            - Kasap S., Capper P. – Handbook of Electronic and Photonic materials (2017)
+            - Kuncser V., Miu L. - Size Effects in Nanostructures. Basic and Applications (2014)
+            - Seeger K. – Semiconductor Physics (1982)
+            - Spaeth J.-M., Overhof H. – Point Defects in Semiconductors and Insulators (2003)
+            - Sutton A.D. – Electronic Structure of Materials (1993)
+            - West A.R. – Solid State Chemistry and Its Applications. Student Edition (2014)
+        - Research methods
+            - Calvin S. – XAFS for Everyone (2013)
+            - Clearfield A., Reibenspies J., Bhuvanesh N. – Principles and Applications of Powder Diffraction (2008)
+            - Dinnebier R.E. – Powder Diffraction. Theory and Practice (2008)
+            - Fan C., Zhao Z. – Synchrotron Radiation in Materials Science. Light Sources, Techniques and Applications (2018)
+            - Goldstein J. – Scanning electron microscopy and X-ray microanalysis (2018)
+            - Pecharsky V.K., Zavalij P.Y. – Fundamentals of Powder Diffraction and Structural Characterization of Materials (2005)
+            - Sopicka-Lizer M. – High-Energy Ball Milling. Mechanochemical Processing of Nanopowders (2010)
+            - Ivensen V.A. – Densification of Metal Powders During Sintering (1973)
+            - Williams D.B., Carter C.B. – Transmission Electron Microscopy for Materials Science (1996)
+            - James F. Shackelford – Introduction to Materials Science for Engineers (2014)
+            - William F. Smith and Javad Hashemi – Foundations of Materials Science and Engineering (2009)
+        - Thermoelectric materials
+            - Maciá-Barber E. – Thermoelectric Materials. Advances and Applications (2015)
+            - Ren Z. – Advanced thermoelectrics: Materials, contacts, devices, and systems (2017)
+            - Rowe D.M. – Handbook of thermoelectrics (1995)
+            - Rowe D.M. - Thermoelectrics and its energy harvesting: Modules, systems, and applications in thermoelectrics (2012)
+            - Laurence M.P. – Thermoelectric materials and devices (2016)
+            - Xiaodong W., Zhiming M.W. – Nanoscale Thermoelectrics (2014)
+            - Felser C. – Heusler Alloys (2016)
+            - Ghatak K.P. – Thermoelectric Power in Nanostructured Materials. Strong Magnetic Fields (2010)
+            - Goldsmid H.J. – [Thermoelectric Refrigeration](https://drive.google.com/open?id=1BDWKHiedT7CEszHXvgiS5oInTCB3Sjem) (1964)
+            - Zlatic V., Hewson A. – New Materials for Thermoelectric Applications: Theory and Experiment (2013)
+            - Kolobov A.V., Tominaga J. – Chalcogenides (2012)
+            - Li H., Wang Z.M. – Bismuth-Containing Compounds (2013)
+            - Nolas G.S., Sharp J., Goldsmid H.J. – Thermoelectrics: Basic Principles and New Materials Developments (2001)
+            - Ravindra N.M., et al. – Thermoelectrics. Fundamentals, Materials Selection, Properties, and Performance (2019)
+            - Skipidarov S., Nikitin M. – Novel Thermoelectric Materials and Device Design Concepts (2019)
+            - Wu J., et al. – Functional Metal Oxide Nanostructures (2012)
+            - Lin Y.-H., et al. – Oxide Thermoelectric Materials. From Basic Principles to Applications (2019)
+            - Park C.R. – Advanced Thermoelectric Materials (2019)
+            - Pineda D.D., Rezaniakolaei A. – Thermoelectric Energy Conversion. Basic Concepts and Device Applications (2017)
+            - Tilley J.D. Richard – Perovskites Structure-Property Relationships (2016)
+            - Zlatic V. – Modern Theory of Thermoelectricity (2014)
+            - Kurosaki K., Takagiwa Y. and Shi X. – Thermoelectric Materials. Principles and Concepts for Enhanced Properties (2020)
+            - Narducci D., Snyder G.J., Fanciulli C. – Advances in Thermoelectricity: Foundational Issues, Materials and Nanotechnology (2021)
+            - Powell A.V. – Inorganic Thermoelectric Materials: From Fundamental Concepts to Materials Design (2021)
+

@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+fdint
+pandas
+openpyxl
+lmfit
+scikit-learn
+tqdm
+jupyter

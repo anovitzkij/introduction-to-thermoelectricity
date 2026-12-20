@@ -1,0 +1,30 @@
+version: 1
+project:
+  title: Introduction to Thermoelectricity
+  authors:
+  - name: Andrei Novitskii
+  github: https://github.com/anovitzkij/introduction-to-thermoelectricity
+  toc:
+  - file: index.md
+  - title: Research Resources
+    children:
+    - file: guide/recommended-literature.md
+    - file: guide/software.md
+    - file: guide/courses-lectures.md
+    - file: guide/tutorials.md
+    - file: guide/databases.md
+    - file: guide/scientific-research-repositories.md
+    - file: guide/research-ethics.md
+    - file: guide/search-for-scientific-publications-and-books.md
+    - file: guide/academic-writing.md
+    - file: guide/data-visualization-and-presentation.md
+    - file: guide/extra.md
+    - file: guide/feedback-and-contributing.md
+    - file: guide/python-scripts.md
+    - file: guide/python-graphing.md
+  - title: Computational Tutorials
+    children:
+    - file: tutorials/effective_mass_model.ipynb
+    - file: tutorials/heat_capacity_fitting.ipynb
+site:
+  template: book-theme

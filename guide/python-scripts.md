@@ -1,0 +1,86 @@
+# Python scripts/programs useful for thermoelectric research
+
+- Transport properties
+    - [AMSET](https://github.com/hackingmaterials/amset) is tool for electronic transport properties calculations from first-principles
+    - [ELECTRA](https://github.com/PatrizioGraziosi/ELECTRA) is a code to solve the Boltzmann transport equation (BTE) for charge carrier using the wave-vector and energy dependent momentum relaxation time approximation, and to compute the charge transport thermoelectric coefficients
+    - Calculate simple semiconductor properties from [effective mass theory](https://github.com/WMD-group/effectivemasstheory) using python
+- Data processing
+    - [lmfit-py](https://github.com/lmfit/lmfit-py) is a **n**on-Linear Least Squares Minimization, with flexible Parameter settings, based on scipy.optimize, and with many additional classes and methods for curve fitting
+    - [LG4X](https://github.com/hidecode221b/LG4X) is a graphical user interface of Python lmfit package was developed for standard X-ray photoemission spectroscopy (XPS) curve fitting analysis
+    - [RAMAN-Deconvolution](https://github.com/MacDumi/RAMAN-Deconvolution) is an application that designed (obviously) for deconvolution of Raman spectra
+    - [Rampy](https://github.com/charlesll/rampy) is a Python library that aims at helping processing spectroscopic data, such as Raman, Infrared or XAS spectra
+    - [Raman-noodles](https://github.com/raman-noodles/Raman-noodles) is a repository containing code for analysis of Raman and IR spectra datasets
+    - [spectrapepper](https://github.com/spectrapepper/spectrapepper) is a Python package for advanced processing and combinatorial analysis of spectroscopy data
+    - [sigma](https://github.com/poyentung/sigma) is an open-source Python library for phase identification and spectrum analysis for energy dispersive x-ray spectroscopy (EDS) datasets
+    - The [Element Movers Distance](https://github.com/lrcfmd/ElMD) for chemical composition similarity
+    - [Python Materials Genomics (pymatgen)](https://github.com/materialsproject/pymatgen) is a robust materials analysis code that defines core object representations for structures and molecules with support for many electronic structure codes
+    - [Chemically Directed Atom Swap Hopping](https://github.com/lrcfmd/ChemDASH) - Crystal structure prediction by swapping atoms in unfavourable chemical environments
+    - [piro](https://github.com/TRI-AMDD/piro) is a software for evaluating pareto-optimal synthesis pathways
+    - [MTEX](https://github.com/mtex-toolbox/mtex) is a free Matlab toolbox for quantitative texture analysis + an open-source [Python library](https://github.com/pyxem/orix) for handling crystal orientation mapping data
+    - [kikuchipy](https://github.com/pyxem/kikuchipy) [ki-ko-chi-pai] is a library for processing, simulating and analyzing electron backscatter diffraction (EBSD) patterns in Python, built on the tools for multi-dimensional data analysis provided by the HyperSpy library
+    - [DREAM3D](https://github.com/BlueQuartzSoftware/DREAM3D) is data analysis program and framework for materials science data analytics, based on the managing framework SIMPL framework
+    - [ThermoPot](https://github.com/NU-CEM/ThermoPot) is a Python package for calculating thermodynamic potentials from first-principles calculations
+    - [BET Surface Identification](https://github.com/fairen-group/betsi-gui) - a program that fully implements the Rouquerol criteria
+    - [beatmap](https://github.com/PMEAL/beatmap) is a conceptulization and vizualization tool for BET analysis utilizing the "Rouquerol criteria”
+- Band structure & phonon dispersion
+    - [sumo](https://github.com/SMTG-UCL/sumo) is a heavyweight plotting tools for *ab initio* calculations
+    - [pyband](https://github.com/QijingZheng/pyband) is a tool for band plot using python matplotlib
+    - [Phonopy](https://github.com/phonopy/phonopy) is an open source package for phonon calculations at harmonic and quasi-harmonic levels
+    - [Effective mass](https://github.com/jarvist/ApproxEffectiveMass) from a bandstructure calculation via ApproxFun fitting to the bands
+    - [Effmass](https://github.com/lucydot/effmass) calculates various definitions of effective mass from the electronic bandstructure of a semiconductor
+    - [Fermi surface](https://github.com/fermisurfaces/IFermi) generation, analysis and visualization
+    - A [Python library](https://github.com/romerogroup/pyprocar) for electronic structure pre/post-processing
+    - [Collection of Python modules & functions](https://github.com/SMTG-UCL/doped) to perform and process solid-state defect calculations
+    - [Tool](https://github.com/badw/phonon-dispersion-projections) for plotting eigendisplacements of individual atoms onto a phonon dispersion
+    - [VaspBandUnfolding](https://github.com/QijingZheng/VaspBandUnfolding) is a python class for dealing with VASP WAVECAR
+- Visualization
+    - [VTAnDeM](https://github.com/ertekin-research-group/VTAnDeM) is a post-processing plotting toolkit for DFT calculations of defects in materials.
+    - [Beautiful atoms](https://github.com/superstar54/beautiful-atoms) is a Python module for drawing and rendering beautiful atoms and molecules using Blender
+    - [blender-drawlattice](https://github.com/BrendanSweeny/blender-drawlattice) is a crude blender script that renders a single-layer of close-packed UV spheres
+    - [Matplotlib styles](https://github.com/garrettj403/SciencePlots) for scientific plotting
+    - [pdCIFplotter](https://github.com/rowlesmr/pdCIFplotter) is a tool for plotting powder diffraction data from CIF files
+    - Make [periodic table map plots](https://github.com/wolverton-research-group/periodic-table-plotter) and pettifor-style trend plots
+    - [ThermoPlotter](https://github.com/SMTG-UCL/ThermoPlotter) is a tool for making data analysis and plotting scripts for thermoelectrics codes used in computational materials science
+    - [Robocrystallographer](https://github.com/hackingmaterials/robocrystallographer) is a tool for automatic generation of crystal structure descriptions
+    - [Diagram](https://github.com/mingrammer/diagrams) as Code for prototyping cloud system architectures
+- Materials Informatics `lists by Sterling G. Baird`
+    - [Codebases](https://github.com/stars/sgbaird/lists/machine-learning-general) related to machine learning in general. For example beginner guides or informational repositories
+    - [Generative machine learning models](https://github.com/stars/sgbaird/lists/machine-learning-generative), e.g. VAEs, GANs, and guided diffusion models
+    - [Generative models](https://github.com/stars/sgbaird/lists/materials-generative-models) applied to the generation of e.g. crystal structures, polymers, or chemical formulas. Additionally, crystal structure prediction
+    - [Denoising diffusion probabilistic models](https://github.com/stars/sgbaird/lists/denoising-diffusion-models) (DDPMs)
+    - Deployable or adaptable [optimization models](https://github.com/stars/sgbaird/lists/optimization-and-tuning), including (many) Bayesian inference, acquisition functions, surrogate models, genetic algorithms, and more
+    - [Benchmarking algorithms or codebases](https://github.com/stars/sgbaird/lists/%EF%B8%8F-materials-benchmarks) for materials informatics
+    - Materials and non-materials [optimization benchmarking frameworks](https://github.com/stars/sgbaird/lists/optimization-benchmarks). Compare the performance of optimizers (especially adaptive design algorithms) on functions
+    - Materials informatics [codebases](https://github.com/stars/sgbaird/lists/materials-discovery) geared towards discovering novel and/or high-performing materials
+    - Materials informatics [codebases related to materials synthesis](https://github.com/stars/sgbaird/lists/materials-synthesis). For example, text-mined synthesis recipes and predictive models
+    - [Composition-based materials informatics models](https://github.com/stars/sgbaird/lists/%EF%B8%8F-composition-predictions) (i.e. use chemical formulas as inputs to predict properties)
+    - [Structure-based materials informatic prediction models](https://github.com/stars/sgbaird/lists/structural-predictions) (e.g. use CIF files to predict material properties)
+    - [Predict molecular properties](https://github.com/stars/sgbaird/lists/molecule-predictions) using e.g. SMILES string
+    - [Codebases](https://github.com/stars/sgbaird/lists/grain-boundaries) related to grain boundary studies: predictive models, simulations, etc.
+    - [Symbolic regression](https://github.com/stars/sgbaird/lists/symbolic-regression) that includes both general machine learning frameworks and materials science applications
+    - [Microstructure informatics](https://github.com/stars/sgbaird/lists/microstructure-informatics): Alloys, microstructures, grain boundaries, and more
+    - Materials informatics tools to evaluate properties using [physics-based models](https://github.com/stars/sgbaird/lists/physics-based-simulations). For example, density functional theory (DFT)
+    - [Materials natural language processing](https://github.com/stars/sgbaird/lists/materials-nlp) (for example, text-mining algorithms and text-based featurization)
+    - [Visualization](https://github.com/stars/sgbaird/lists/visualization) tools, whether specific to materials informatics or not
+    - [Materials teaching](https://github.com/stars/sgbaird/lists/materials-teaching) with focus on materials informatics pedagogy, including teaching, tutorials, summer schools, etc. Also includes chem informatics and selected general ML.
+    - Image-based [computer vision repositories](https://github.com/stars/sgbaird/lists/computer-vision), e.g. generative models, super-resolution tasks, image classification
+    - Non-domain-specific [codebases](https://github.com/stars/sgbaird/lists/python-enhancements) that can be incorporated into materials informatics models to enhance the code, make it more user-friendly, etc.
+    - [Codebases](https://github.com/stars/sgbaird/lists/image-predictions) related to using microstructural images and other spatial data to predict materials properties
+    - [Software](https://github.com/stars/sgbaird/lists/unix-only) that only directly support (e.g. are only tested on) UNIX platforms, esp. Linux and MacOS. I.e. software that doesn't support Windows
+    - [Algorithms related to invariance](https://github.com/stars/sgbaird/lists/invariance), e.g. 3D special Euclidean (SE(3)) networks
+- Other
+    - Program for constructing [Brillouin zones](https://github.com/hedhyw/BrillouinZones) in three- and two-dimensional space
+    - Content aware [image resize library](https://github.com/esimov/caire)
+    - A [list of databases, datasets and books/handbooks](https://github.com/sedaoturak/data-resources-for-materials-science) where you can find materials properties for machine learning applications
+    - Github Pages [template for academic personal websites](https://github.com/academicpages/academicpages.github.io), forked from mmistakes/minimal-mistakes
+    - [Curated list](https://github.com/tilde-lab/awesome-materials-informatics) of known efforts in materials informatics
+    - [atomate](https://github.com/hackingmaterials/atomate) is a powerful software for computational materials science and contains pre-built workflows
+    - [JARVIS](https://github.com/JARVIS-Materials-Design/jarvis-tools-notebooks) is a Google-Colab Notebook Collection for Materials Design
+    - [Reaction Network](https://github.com/GENESIS-EFRC/reaction-network) is a Python package for predicting likely inorganic chemical reaction pathways using graph theory
+    - [Repositories](https://github.com/stars/sgbaird/lists/code-development) related to code development and [automation](https://github.com/stars/sgbaird/lists/automation-software) (including [low-cost one](https://github.com/stars/sgbaird/lists/low-cost-automation)) `lists by Sterling G. Baird`
+    - Codebases meant to enhance the workflow for [scientific publishing](https://github.com/stars/sgbaird/lists/scientific-publishing) (for example, enhancements to LaTeX workflows) `list by Sterling G. Baird`
+    - [Codebases related to laboratory automation](https://github.com/stars/sgbaird/lists/lab-automation), such as automatic control and logging of experimental hardware `list by Sterling G. Baird`
+    - [Template repositories](https://github.com/stars/sgbaird/lists/templates), especially for Python `list by Sterling G. Baird`
+    
+
+More useful repositories can be found [here](https://github.com/anovitzkij?tab=stars).
