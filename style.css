@@ -322,3 +322,18 @@ header img[alt="Thermoelectric module"] {
         transform: none;
     }
 }
+
+/* Computational tutorial illustrations */
+
+.te-tutorial img {
+    width: 100%;
+    aspect-ratio: 20 / 13;
+    object-fit: contain;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+.te-tutorial:hover {
+    border-color: #f59e0b !important;
+}
