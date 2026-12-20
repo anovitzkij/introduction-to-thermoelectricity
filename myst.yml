@@ -32,7 +32,12 @@ site:
 
   options:
     style: ./style.css
+
+    logo: ./logo.svg
+    logo_dark: ./logo.svg
     logo_text: Thermoelectricity
+    logo_alt: Thermoelectric module
+    favicon: ./logo.svg
 
     hide_toc: false
     hide_outline: false
