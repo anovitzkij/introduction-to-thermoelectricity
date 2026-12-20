@@ -259,3 +259,66 @@ button:hover {
 }
 
 /* End of theme */
+
+/* ==================================================
+   Homepage resource cards
+   ================================================== */
+
+.te-card {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+    border-radius: 10px !important;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.te-card:hover {
+    background-color: #1c2128 !important;
+    border-color: #b45309 !important;
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.te-card a {
+    text-decoration: none !important;
+}
+
+.te-card strong {
+    color: #f59e0b;
+}
+
+.te-card p {
+    color: #c9d1d9;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.te-tutorial {
+    border-top: 3px solid #b45309 !important;
+}
+
+/* Header logo */
+
+header img[alt="Thermoelectric module"] {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .te-card {
+        transition: none;
+    }
+
+    .te-card:hover {
+        transform: none;
+    }
+}
